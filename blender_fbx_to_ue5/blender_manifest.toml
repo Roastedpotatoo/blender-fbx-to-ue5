@@ -1,0 +1,16 @@
+schema_version = "1.0.0"
+
+id = "blender_fbx_to_ue5"
+version = "0.1.0"
+name = "FBX to UE5"
+tagline = "Export selected meshes to FBX and generate a UE5 import script"
+maintainer = "Yujie"
+type = "add-on"
+
+blender_version_min = "4.2.0"
+
+license = [
+  "SPDX:GPL-3.0-or-later",
+]
+
+tags = ["Pipeline", "Import-Export"]
