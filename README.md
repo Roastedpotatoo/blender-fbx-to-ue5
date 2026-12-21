@@ -19,6 +19,11 @@ When moving environment assets from Blender to Unreal Engine 5, objects often ar
 - Blender 4.2 or later (packaged as a Blender extension)
 - Unreal Engine 5 with the **Python Editor Script Plugin** enabled (only needed to run the generated import script)
 
+## Tested with
+
+- Blender 4.3.2 and 5.2
+- Unreal Engine 5.8
+
 ## Installation
 
 1. Download the latest `blender_fbx_to_ue5.zip` from the [Releases](../../releases) page.
